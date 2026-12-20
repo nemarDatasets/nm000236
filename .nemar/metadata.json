@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of an EEG-based BCI experiment in Virtual Reality using P300",
-  "description": "EEG recordings from 21 healthy participants performing a visual P300 brain-computer interface speller task in two conditions: on a personal computer and in virtual reality with a passive smartphone-based head-mounted display. The study compares physiological, subjective and performance aspects of P300-based BCI across the two platforms. Data were recorded with 16 wet electrodes at 512 Hz at GIPSA-lab in 2018.",
-  "methods_description": "Two randomized sessions (PC and VR) per participant, each with 12 blocks of 5 repetitions. In each repetition, 12 groups of 6 symbols flashed in a 6x6 matrix, with each symbol flashing exactly twice. Stimuli were produced with the Unity engine. EEG was recorded with a g.USBamp amplifier (16 electrodes, 10-10 montage, right earlobe reference, AFZ ground) and OpenViBE software. Random feedback was given after each repetition.",
+  "description": "EEG recordings from 21 healthy participants performing a visual P300 brain-computer interface speller task on both a personal computer and a passive smartphone-based virtual reality headset. The study compares physiological, subjective, and performance aspects of P300-based BCI across the two platforms. Data were recorded with 16 wet electrodes at 512 Hz at GIPSA-lab in 2018, using identical Unity-based visual stimulation in both conditions.",
+  "methods_description": "Two randomized sessions (PC and VR) were recorded, each with 12 blocks of 5 repetitions. In each repetition, groups of 6 symbols in a 6x6 matrix of white crosses flashed so that each symbol flashed twice, and the target flashed in 2 of the 12 flashes. EEG was acquired with a g.USBamp amplifier and 16 electrodes (EasyCap, 10-10 montage) referenced to the right earlobe, using OpenVibe. VR used a VRElegiant passive HMD with a Huawei Mate 7 smartphone.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,28 +28,22 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "Virtual Reality",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000076142"
+      "term": "EEG"
     },
     {
       "term": "P300"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
       "term": "event-related potentials"
     },
     {
-      "term": "visual speller"
+      "term": "visual stimulation"
     }
   ],
   "related_identifiers": [
@@ -90,16 +84,18 @@
     "eeg"
   ],
   "sizes": [
-    "989 MB (2563 files)"
+    "1.46 GB (7603 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".json",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "4e399c640cad744eeb837cff8fc8ca3eb0071d6ca89ebd478e6db5216b53484b"
+  "source_hash": "2955289e84093989ecc373027657cbf41b7d203c413873dfc35ac9b03749f208"
 }
